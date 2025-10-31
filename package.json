@@ -1,5 +1,5 @@
 {
-  "name": "gmail-ai-agent-mcp",
+  "name": "@iflow-mcp/mcp-gmail-v1",
   "version": "1.0.1",
   "main": "dist/index.js",
   "license": "Apache-2.0",
